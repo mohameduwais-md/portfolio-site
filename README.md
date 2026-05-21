@@ -1,1 +1,1 @@
-# portfolio-site
+Learning web development and programming projects.# portfolio-site
